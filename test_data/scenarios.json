@@ -1,0 +1,127 @@
+{
+  "scenarios": [
+    {
+      "id": "jerusalem_summer",
+      "location": {
+        "name": "",
+        "latitude": 31.7719,
+        "longitude": 35.217,
+        "elevation": 754,
+        "timezone": "Asia/Jerusalem"
+      },
+      "date": "2024-07-01"
+    },
+    {
+      "id": "lakewood_nj_winter",
+      "location": {
+        "name": "Lakewood, NJ",
+        "latitude": 40.096,
+        "longitude": -74.222,
+        "elevation": 0,
+        "timezone": "America/New_York"
+      },
+      "date": "2024-01-01"
+    },
+    {
+      "id": "lakewood_nj_summer",
+      "location": {
+        "name": "Lakewood, NJ",
+        "latitude": 40.096,
+        "longitude": -74.222,
+        "elevation": 0,
+        "timezone": "America/New_York"
+      },
+      "date": "2024-07-01"
+    },
+    {
+      "id": "jerusalem_2024",
+      "location": {
+        "name": "Jerusalem",
+        "latitude": 31.7719,
+        "longitude": 35.217,
+        "elevation": 754,
+        "timezone": "Asia/Jerusalem"
+      },
+      "start_date": "2024-01-01",
+      "end_date": "2024-12-31"
+    },
+    {
+      "id": "london_summer",
+      "location": {
+        "name": "London",
+        "latitude": 51.5072,
+        "longitude": -0.1275,
+        "elevation": 11,
+        "timezone": "Europe/London"
+      },
+      "date": "2024-07-01"
+    },
+    {
+      "id": "london_2024",
+      "location": {
+        "name": "London",
+        "latitude": 51.5072,
+        "longitude": -0.1275,
+        "elevation": 11,
+        "timezone": "Europe/London"
+      },
+      "start_date": "2024-01-01",
+      "end_date": "2024-12-31"
+    },
+    {
+      "id": "reykjavik_equinox",
+      "location": {
+        "name": "Reykjavik",
+        "latitude": 64.1466,
+        "longitude": -21.9426,
+        "elevation": 0,
+        "timezone": "Atlantic/Reykjavik"
+      },
+      "date": "2017-03-21"
+    },
+    {
+      "id": "everest_equinox",
+      "location": {
+        "name": "Mount Everest",
+        "latitude": 27.9881,
+        "longitude": 86.925,
+        "elevation": 8826.0,
+        "timezone": "Asia/Kathmandu"
+      },
+      "date": "2017-10-17"
+    },
+    {
+      "id": "lakewood_nj_equinox_sea_level",
+      "location": {
+        "name": "Lakewood, NJ",
+        "latitude": 40.0721087,
+        "longitude": -74.2400243,
+        "elevation": 0,
+        "timezone": "America/New_York"
+      },
+      "date": "2017-10-17"
+    },
+    {
+      "id": "lakewood_nj_equinox_elevation",
+      "location": {
+        "name": "Lakewood, NJ",
+        "latitude": 40.0721087,
+        "longitude": -74.2400243,
+        "elevation": 15,
+        "timezone": "America/New_York"
+      },
+      "date": "2017-10-17"
+    },
+    {
+      "id": "tromso_summer_solstice",
+      "location": {
+        "name": "Tromso",
+        "latitude": 69.6492,
+        "longitude": 18.9553,
+        "elevation": 0,
+        "timezone": "Europe/Oslo"
+      },
+      "date": "2017-06-21"
+    }
+  ]
+}

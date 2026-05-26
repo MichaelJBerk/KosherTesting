@@ -1,0 +1,11 @@
+[submodule "adapters/java-v2/lib/zmanim"]
+	path = adapters/java-v2/lib/zmanim
+	url = https://github.com/KosherJava/zmanim.git
+	branch = zmanim-2.x
+[submodule "adapters/java-v3/lib/zmanim"]
+	path = adapters/java-v3/lib/zmanim
+	url = https://github.com/KosherJava/zmanim.git
+	branch = 3-0-modernization
+[submodule "adapters/rust/lib/zmanim"]
+	path = adapters/rust/lib/zmanim
+	url = https://github.com/dickermoshe/rust-zmanim-project

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "getZmanMolad",
+    "java": "getZmanMolad",
+    "java3": "getZmanMolad",
+    "swift": "zmanMolad",
+    "rust": "getZmanMolad"
+  },
+  {
+    "id": "getTchilasZmanKidushLevana3Days",
+    "java": "getTchilasZmanKidushLevana3Days",
+    "java3": "getTchilasZmanKidushLevana3Days",
+    "swift": "tchilasZmanKidushLevana3Days",
+    "rust": "getTchilasZmanKidushLevana3Days"
+  },
+  {
+    "id": "getTchilasZmanKidushLevana7Days",
+    "java": "getTchilasZmanKidushLevana7Days",
+    "java3": "getTchilasZmanKidushLevana7Days",
+    "swift": "tchilasZmanKidushLevana7Days",
+    "rust": "getTchilasZmanKidushLevana7Days"
+  },
+  {
+    "id": "getSofZmanKidushLevana15Days",
+    "java": "getSofZmanKidushLevana15Days",
+    "java3": "getSofZmanKidushLevana15Days",
+    "swift": "sofZmanKidushLevana15Days",
+    "rust": "getSofZmanKidushLevana15Days"
+  },
+  {
+    "id": "getSofZmanKidushLevanaBetweenMoldos",
+    "java": "getSofZmanKidushLevanaBetweenMoldos",
+    "java3": "getSofZmanKidushLevanaBetweenMoldos",
+    "swift": "sofZmanKidushLevanaBetweenMoldos",
+    "rust": "getSofZmanKidushLevanaBetweenMoldos"
+  }
+]

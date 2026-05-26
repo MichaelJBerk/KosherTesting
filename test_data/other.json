@@ -1,0 +1,37 @@
+{
+	"other": [
+		{
+      "id": "jerusalem_summer",
+      "location": {
+        "name": "Jerusalem, Israel",
+        "latitude": 31.7719,
+        "longitude": 35.217,
+        "elevation": 754,
+        "timezone": "Asia/Jerusalem"
+      },
+      "date": "2024-07-01"
+    },
+	 {
+      "id": "lakewood_nj_winter",
+      "location": {
+        "name": "Lakewood, NJ",
+        "latitude": 40.096,
+        "longitude": -74.222,
+        "elevation": 0,
+        "timezone": "America/New_York"
+      },
+      "date": "2024-01-01"
+    },
+    {
+      "id": "lakewood_nj_summer",
+      "location": {
+        "name": "Lakewood, NJ",
+        "latitude": 40.096,
+        "longitude": -74.222,
+        "elevation": 0,
+        "timezone": "America/New_York"
+      },
+      "date": "2024-07-01"
+    }
+	]
+}

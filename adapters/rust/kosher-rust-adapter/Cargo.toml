@@ -1,0 +1,11 @@
+[package]
+name = "kosher-rust-adapter"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+zmanim-calculator = { path = "../lib/zmanim/crates/zmanim-calculator" }
+chrono = "0.4"
+chrono-tz = "0.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

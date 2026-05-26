@@ -1,0 +1,24 @@
+{
+	"configurations": [
+		{
+			"type": "swift",
+			"request": "launch",
+			"args": [],
+			"cwd": "${workspaceFolder:KosherTesting}/adapters/swift/kosher-swift-adapter",
+			"name": "Debug kosher-swift-adapter (adapters/swift/kosher-swift-adapter)",
+			"target": "kosher-swift-adapter",
+			"configuration": "debug",
+			"preLaunchTask": "swift: Build Debug kosher-swift-adapter (adapters/swift/kosher-swift-adapter)"
+		},
+		{
+			"type": "swift",
+			"request": "launch",
+			"args": [],
+			"cwd": "${workspaceFolder:KosherTesting}/adapters/swift/kosher-swift-adapter",
+			"name": "Release kosher-swift-adapter (adapters/swift/kosher-swift-adapter)",
+			"target": "kosher-swift-adapter",
+			"configuration": "release",
+			"preLaunchTask": "swift: Build Release kosher-swift-adapter (adapters/swift/kosher-swift-adapter)"
+		}
+	]
+}

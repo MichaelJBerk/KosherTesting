@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "danismithkosherswift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/MichaelJBerk/DaniSmithKosherSwift",
+      "state" : {
+        "branch" : "ds-master-accuracy",
+        "revision" : "f93bf0d6b22aa9183a896391882bd03460c0b463"
+      }
+    }
+  ],
+  "version" : 2
+}

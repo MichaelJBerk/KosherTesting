@@ -1,0 +1,7 @@
+# Rust artifacts
+target/
+**/*.rs.bk
+
+# Cargo lock file is usually committed for binaries, 
+# but since this is an adapter project we can keep it for now.
+# kosher-rust-adapter/Cargo.lock

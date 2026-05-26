@@ -1,0 +1,800 @@
+[
+  {
+    "id": "getAlos120",
+    "java": "getAlos120Minutes",
+    "java3": "getAlos120Minutes",
+    "swift": "alos120",
+    "rust": "getAlos120"
+  },
+  {
+    "id": "getAlos120Zmanis",
+    "java": "getAlos120Zmanis",
+    "java3": "getAlos120Zmanis",
+    "swift": "alos120Zmanis",
+    "rust": "getAlos120Zmanis"
+  },
+  {
+    "id": "getAlos16Point1Degrees",
+    "java": "getAlos16Point1Degrees",
+    "java3": "getAlos16Point1Degrees",
+    "swift": "alos16Point1Degrees",
+    "rust": "getAlos16Point1Degrees"
+  },
+  {
+    "id": "getAlos18Degrees",
+    "java": "getAlos18Degrees",
+    "java3": "getAlos18Degrees",
+    "swift": "alos18Degrees",
+    "rust": "getAlos18Degrees"
+  },
+  {
+    "id": "getAlos19Degrees",
+    "java": "getAlos19Degrees",
+    "java3": "getAlos19Degrees",
+    "swift": "alos19Degrees",
+    "rust": "getAlos19Degrees"
+  },
+  {
+    "id": "getAlos19Point8Degrees",
+    "java": "getAlos19Point8Degrees",
+    "java3": "getAlos19Point8Degrees",
+    "swift": "alos19Point8Degrees",
+    "rust": "getAlos19Point8Degrees"
+  },
+  {
+    "id": "getAlos26Degrees",
+    "java": "getAlos26Degrees",
+    "java3": "getAlos26Degrees",
+    "swift": "alos26Degrees",
+    "rust": "getAlos26Degrees"
+  },
+  {
+    "id": "getAlos60",
+    "java": "getAlos60Minutes",
+    "java3": "getAlos60Minutes",
+    "swift": "alos60",
+    "rust": "getAlos60"
+  },
+  {
+    "id": "getAlos72Zmanis",
+    "java": "getAlos72Zmanis",
+    "java3": "getAlos72Zmanis",
+    "swift": "alos72Zmanis",
+    "rust": "getAlos72Zmanis"
+  },
+  {
+    "id": "getAlos90",
+    "java": "getAlos90Minutes",
+    "java3": "getAlos90Minutes",
+    "swift": "alos90",
+    "rust": "getAlos90"
+  },
+  {
+    "id": "getAlos90Zmanis",
+    "java": "getAlos90Zmanis",
+    "java3": "getAlos90Zmanis",
+    "swift": "alos90Zmanis",
+    "rust": "getAlos90Zmanis"
+  },
+  {
+    "id": "getAlos96",
+    "java": "getAlos96Minutes",
+    "java3": "getAlos96Minutes",
+    "swift": "alos96",
+    "rust": "getAlos96"
+  },
+  {
+    "id": "getAlos96Zmanis",
+    "java": "getAlos96Zmanis",
+    "java3": "getAlos96Zmanis",
+    "swift": "alos96Zmanis",
+    "rust": "getAlos96Zmanis"
+  },
+  {
+    "id": "getAlosBaalHatanya",
+    "java": "getAlosBaalHatanya",
+    "java3": "getAlosBaalHatanya",
+    "swift": "alosBaalHatanya",
+    "rust": "getAlosBaalHatanya"
+  },
+  {
+    "id": "getAlosHashachar",
+    "java": "getAlos16Point1Degrees",
+    "java3": "getAlos16Point1Degrees",
+    "swift": "alosHashachar",
+    "rust": "getAlosHashachar"
+  },
+  {
+    "id": "getChatzos",
+    "java": "getChatzosHayom",
+    "java3": "getChatzosHayom",
+    "swift": "chatzos",
+    "rust": "getChatzos"
+  },
+  {
+    "id": "getMinchaGedola",
+    "java": "getMinchaGedolaGRA",
+    "java3": "getMinchaGedolaGRA",
+    "swift": "minchaGedolah",
+    "rust": "getMinchaGedola"
+  },
+  {
+    "id": "getMinchaKetana",
+    "java": "getMinchaKetanaGRA",
+    "java3": "getMinchaKetanaGRA",
+    "swift": "minchaKetana",
+    "rust": "getMinchaKetana"
+  },
+  {
+    "id": "getPlagHamincha",
+    "java": "getPlagHaminchaGRA",
+    "java3": "getPlagHaminchaGRA",
+    "swift": "plagHamincha",
+    "rust": "getPlagHamincha"
+  },
+  {
+    "id": "getSofZmanAchilasChametzGRA",
+    "java": "getSofZmanAchilasChametzGRA",
+    "java3": "getSofZmanAchilasChametzGRA",
+    "swift": "latestAchilasChametzGra",
+    "rust": "getSofZmanAchilasChametzGRA"
+  },
+  {
+    "id": "getSofZmanBiurChametzGRA",
+    "java": "getSofZmanBiurChametzGRA",
+    "java3": "getSofZmanBiurChametzGRA",
+    "swift": "latestBiurChametzGra",
+    "rust": "getSofZmanBiurChametzGRA"
+  },
+  {
+    "id": "getSofZmanAchilasChametzBaalHatanya",
+    "java": "getSofZmanAchilasChametzBaalHatanya",
+    "java3": "getSofZmanAchilasChametzBaalHatanya",
+    "swift": "latestAchilasChametzBaalHatanya",
+    "rust": "getSofZmanAchilasChametzBaalHatanya"
+  },
+  {
+    "id": "getSofZmanBiurChametzBaalHatanya",
+    "java": "getSofZmanBiurChametzBaalHatanya",
+    "java3": "getSofZmanBiurChametzBaalHatanya",
+    "swift": "latestBiurChametzBaalHatanya",
+    "rust": "getSofZmanBiurChametzBaalHatanya"
+  },
+  {
+    "id": "getSofZmanShmaGRA",
+    "java": "getSofZmanShmaGRA",
+    "java3": "getSofZmanShmaGRA",
+    "swift": "latestShemaGra",
+    "rust": "getSofZmanShmaGRA"
+  },
+  {
+    "id": "getSofZmanShmaMGA",
+    "java": "getSofZmanShmaMGA72Minutes",
+    "java3": "getSofZmanShmaMGA72Minutes",
+    "swift": "latestShemaMga",
+    "rust": "getSofZmanShmaMGA"
+  },
+  {
+    "id": "getSofZmanTfilaGRA",
+    "java": "getSofZmanTfilaGRA",
+    "java3": "getSofZmanTfilaGRA",
+    "swift": "latestTefilaGra",
+    "rust": "getSofZmanTfilaGRA"
+  },
+  {
+    "id": "getSofZmanTfilaMGA",
+    "java": "getSofZmanTfilaMGA72Minutes",
+    "java3": "getSofZmanTfilaMGA72Minutes",
+    "swift": "latestTefilaMga",
+    "rust": "getSofZmanTfilaMGA"
+  },
+  {
+    "id": "getShaahZmanisGra",
+    "java": "getShaahZmanisGRA",
+    "java3": "getShaahZmanisGRA",
+    "swift": "shaahZmanisGra",
+    "rust": "getShaahZmanisGra"
+  },
+  {
+    "id": "getShaahZmanisMGA",
+    "java": "getShaahZmanis72Minutes",
+    "java3": "getShaahZmanis72Minutes",
+    "swift": "shaahZmanisMga",
+    "rust": "getShaahZmanisMGA"
+  },
+  {
+    "id": "getSunrise",
+    "java": "getSunrise",
+    "java3": "getSunrise",
+    "swift": "sunrise",
+    "rust": "getSunrise"
+  },
+  {
+    "id": "getSunset",
+    "java": "getSunset",
+    "java3": "getSunset",
+    "swift": "sunset",
+    "rust": "getSunset"
+  },
+  {
+    "id": "getTzais",
+    "java": "getTzaisGeonim8Point5Degrees",
+    "java3": "getTzaisGeonim8Point5Degrees",
+    "swift": "tzeis",
+    "rust": "getTzais"
+  },
+  {
+    "id": "getTzais60",
+    "java": "getTzais60Minutes",
+    "java3": "getTzais60Minutes",
+    "swift": "tzeis60",
+    "rust": "getTzais60"
+  },
+  {
+    "id": "getTzais72",
+    "java": "getTzais72Minutes",
+    "java3": "getTzais72Minutes",
+    "swift": "tzeis72",
+    "rust": "getTzais72"
+  },
+  {
+    "id": "getTzais72Zmanis",
+    "java": "getTzais72Zmanis",
+    "java3": "getTzais72Zmanis",
+    "swift": "tzeis72Zmanis",
+    "rust": "getTzais72Zmanis"
+  },
+  {
+    "id": "getTzais90",
+    "java": "getTzais90Minutes",
+    "java3": "getTzais90Minutes",
+    "swift": "tzeis90",
+    "rust": "getTzais90"
+  },
+  {
+    "id": "getTzais90Zmanis",
+    "java": "getTzais90Zmanis",
+    "java3": "getTzais90Zmanis",
+    "swift": "tzeis90Zmanis",
+    "rust": "getTzais90Zmanis"
+  },
+  {
+    "id": "getTzais96",
+    "java": "getTzais96Minutes",
+    "java3": "getTzais96Minutes",
+    "swift": "tzeis96",
+    "rust": "getTzais96"
+  },
+  {
+    "id": "getTzais96Zmanis",
+    "java": "getTzais96Zmanis",
+    "java3": "getTzais96Zmanis",
+    "swift": "tzeis96Zmanis",
+    "rust": "getTzais96Zmanis"
+  },
+  {
+    "id": "getTzais120",
+    "java": "getTzais120Minutes",
+    "java3": "getTzais120Minutes",
+    "swift": "tzeis120",
+    "rust": "getTzais120"
+  },
+  {
+    "id": "getTzais120Zmanis",
+    "java": "getTzais120Zmanis",
+    "java3": "getTzais120Zmanis",
+    "swift": "tzeis120Zmanis",
+    "rust": "getTzais120Zmanis"
+  },
+  {
+    "id": "getTzais16Point1Degrees",
+    "java": "getTzais16Point1Degrees",
+    "java3": "getTzais16Point1Degrees",
+    "swift": "tzeis16Point1Degrees",
+    "rust": "getTzais16Point1Degrees"
+  },
+  {
+    "id": "getTzais18Degrees",
+    "java": "getTzais18Degrees",
+    "java3": "getTzais18Degrees",
+    "swift": "tzeis18Degrees",
+    "rust": "getTzais18Degrees"
+  },
+  {
+    "id": "getTzais19Point8Degrees",
+    "java": "getTzais19Point8Degrees",
+    "java3": "getTzais19Point8Degrees",
+    "swift": "tzeis19Point8Degrees",
+    "rust": "getTzais19Point8Degrees"
+  },
+  {
+    "id": "getTzais26Degrees",
+    "java": "getTzais26Degrees",
+    "java3": "getTzais26Degrees",
+    "swift": "tzeis26Degrees",
+    "rust": "getTzais26Degrees"
+  },
+  {
+    "id": "getTzaisBaalHatanya",
+    "java": "getTzaisBaalHatanya",
+    "java3": "getTzaisBaalHatanya",
+    "swift": "tzeisBaalHatanya",
+    "rust": "getTzaisBaalHatanya"
+  },
+  {
+    "id": "getTzaisAteretTorah",
+    "java": "getTzaisAteretTorah",
+    "java3": "getTzaisAteretTorah",
+    "swift": "tzeisAteretTorah",
+    "rust": "getTzaisAteretTorah"
+  },
+  {
+    "id": "getShaahZmanis19Point8Degrees",
+    "java": "getShaahZmanis19Point8Degrees",
+    "java3": "getShaahZmanis19Point8Degrees",
+    "swift": "shaahZmanis19Point8Degrees",
+    "rust": "getShaahZmanis19Point8Degrees"
+  },
+  {
+    "id": "getShaahZmanis18Degrees",
+    "java": "getShaahZmanis18Degrees",
+    "java3": "getShaahZmanis18Degrees",
+    "swift": "shaahZmanis18Degrees",
+    "rust": "getShaahZmanis18Degrees"
+  },
+  {
+    "id": "getShaahZmanis26Degrees",
+    "java": "getShaahZmanis26Degrees",
+    "java3": "getShaahZmanis26Degrees",
+    "swift": "shaahZmanis26Degrees",
+    "rust": "getShaahZmanis26Degrees"
+  },
+  {
+    "id": "getShaahZmanis16Point1Degrees",
+    "java": "getShaahZmanis16Point1Degrees",
+    "java3": "getShaahZmanis16Point1Degrees",
+    "swift": "shaahZmanis16Point1Degrees",
+    "rust": "getShaahZmanis16Point1Degrees"
+  },
+  {
+    "id": "getShaahZmanis60Minutes",
+    "java": "getShaahZmanis60Minutes",
+    "java3": "getShaahZmanis60Minutes",
+    "swift": "shaahZmanis60Minutes",
+    "rust": "getShaahZmanis60Minutes"
+  },
+  {
+    "id": "getShaahZmanis72Minutes",
+    "java": "getShaahZmanis72Minutes",
+    "java3": "getShaahZmanis72Minutes",
+    "swift": "shaahZmanis72Minutes",
+    "rust": "getShaahZmanis72Minutes"
+  },
+  {
+    "id": "getShaahZmanis72MinutesZmanis",
+    "java": "getShaahZmanis72MinutesZmanis",
+    "java3": "getShaahZmanis72MinutesZmanis",
+    "swift": "shaahZmanis72MinutesZmanis",
+    "rust": "getShaahZmanis72MinutesZmanis"
+  },
+  {
+    "id": "getShaahZmanis90Minutes",
+    "java": "getShaahZmanis90Minutes",
+    "java3": "getShaahZmanis90Minutes",
+    "swift": "shaahZmanis90Minutes",
+    "rust": "getShaahZmanis90Minutes"
+  },
+  {
+    "id": "getShaahZmanis90MinutesZmanis",
+    "java": "getShaahZmanis90MinutesZmanis",
+    "java3": "getShaahZmanis90MinutesZmanis",
+    "swift": "shaahZmanis90MinutesZmanis",
+    "rust": "getShaahZmanis90MinutesZmanis"
+  },
+  {
+    "id": "getShaahZmanis96MinutesZmanis",
+    "java": "getShaahZmanis96MinutesZmanis",
+    "java3": "getShaahZmanis96MinutesZmanis",
+    "swift": "shaahZmanis96MinutesZmanis",
+    "rust": "getShaahZmanis96MinutesZmanis"
+  },
+  {
+    "id": "getShaahZmanisAteretTorah",
+    "java": "getShaahZmanisAteretTorah",
+    "java3": "getShaahZmanisAteretTorah",
+    "swift": "shaahZmanisAteretTorah",
+    "rust": "getShaahZmanisAteretTorah"
+  },
+  {
+    "id": "getShaahZmanis96Minutes",
+    "java": "getShaahZmanis96Minutes",
+    "java3": "getShaahZmanis96Minutes",
+    "swift": "shaahZmanis96Minutes",
+    "rust": "getShaahZmanis96Minutes"
+  },
+  {
+    "id": "getShaahZmanis120Minutes",
+    "java": "getShaahZmanis120Minutes",
+    "java3": "getShaahZmanis120Minutes",
+    "swift": "shaahZmanis120Minutes",
+    "rust": "getShaahZmanis120Minutes"
+  },
+  {
+    "id": "getShaahZmanis120MinutesZmanis",
+    "java": "getShaahZmanis120MinutesZmanis",
+    "java3": "getShaahZmanis120MinutesZmanis",
+    "swift": "shaahZmanis120MinutesZmanis",
+    "rust": "getShaahZmanis120MinutesZmanis"
+  },
+  {
+    "id": "getShaahZmanisBaalHatanya",
+    "java": "getShaahZmanisBaalHatanya",
+    "java3": "getShaahZmanisBaalHatanya",
+    "swift": "shaahZmanisBaalHatanya",
+    "rust": "getShaahZmanisBaalHatanya"
+  },
+  {
+    "id": "getShaahZmanisAlos16Point1ToTzais3Point8",
+    "java": "getShaahZmanisAlos16Point1ToTzais3Point8",
+    "java3": "getShaahZmanisAlos16Point1ToTzais3Point8",
+
+    "rust": "getShaahZmanisAlos16Point1ToTzais3Point8"
+  },
+  {
+    "id": "getShaahZmanisAlos16Point1ToTzais3Point7",
+    "java": "getShaahZmanisAlos16Point1ToTzais3Point7",
+    "java3": "getShaahZmanisAlos16Point1ToTzais3Point7",
+
+    "rust": "getShaahZmanisAlos16Point1ToTzais3Point7"
+  },
+  {
+    "id": "getMisheyakir12Point85Degrees",
+    "java": "getMisheyakir12Point85Degrees",
+    "java3": "getMisheyakir12Point85Degrees",
+
+    "rust": "getMisheyakir12Point85Degrees"
+  },
+  {
+    "id": "getMisheyakir11Point5Degrees",
+    "java": "getMisheyakir11Point5Degrees",
+    "java3": "getMisheyakir11Point5Degrees",
+    "swift": "misheyakir11Point5Degrees",
+    "rust": "getMisheyakir11Point5Degrees"
+  },
+  {
+    "id": "getMisheyakir11Degrees",
+    "java": "getMisheyakir11Degrees",
+    "java3": "getMisheyakir11Degrees",
+    "swift": "misheyakir11Degrees",
+    "rust": "getMisheyakir11Degrees"
+  },
+  {
+    "id": "getMisheyakir10Point2Degrees",
+    "java": "getMisheyakir10Point2Degrees",
+    "java3": "getMisheyakir10Point2Degrees",
+    "swift": "misheyakir10Point2Degrees",
+    "rust": "getMisheyakir10Point2Degrees"
+  },
+  {
+    "id": "getMisheyakir7Point65Degrees",
+    "java": "getMisheyakir7Point65Degrees",
+    "java3": "getMisheyakir7Point65Degrees",
+    "swift": "misheyakir7Point65Degrees",
+    "rust": "getMisheyakir7Point65Degrees"
+  },
+  {
+    "id": "getMisheyakir9Point5Degrees",
+    "java": "getMisheyakir9Point5Degrees",
+    "java3": "getMisheyakir9Point5Degrees",
+    "swift": "misheyakir9Point5Degrees",
+    "rust": "getMisheyakir9Point5Degrees"
+  },
+  {
+    "id": "getBainHashmashosRT13Point24Degrees",
+    "java": "getBainHashmashosRT13Point24Degrees",
+    "java3": "getBainHashmashosRT13Point24Degrees",
+    "swift": "beinHashmashosRT13Point24Degrees",
+    "rust": "getBainHashmashosRT13Point24Degrees"
+  },
+  {
+    "id": "getBainHashmashosRT58Point5Minutes",
+    "java": "getBainHashmashosRT58Point5Minutes",
+    "java3": "getBainHashmashosRT58Point5Minutes",
+    "swift": "beinHashmashosRT58Point5Minutes",
+    "rust": "getBainHashmashosRT58Point5Minutes"
+  },
+  {
+    "id": "getBainHashmashosRT13Point5MinutesBefore7Point083Degrees",
+    "java": "getBainHashmashosRT13Point5MinutesBefore7Point083Degrees",
+    "java3": "getBainHashmashosRT13Point5MinutesBefore7Point083Degrees",
+    "swift": "beinHashmashosRT13Point5MinutesBefore7Point083Degrees",
+    "rust": "getBainHashmashosRT13Point5MinutesBefore7Point083Degrees"
+  },
+  {
+    "id": "getBainHashmashosRT2Stars",
+    "java": "getBainHashmashosRT2Stars",
+    "java3": "getBainHashmashosRT2Stars",
+    "swift": "beinHashmashosRT2Stars",
+    "rust": "getBainHashmashosRT2Stars"
+  },
+  {
+    "id": "getBainHashmashosYereim18Minutes",
+    "java": "getBainHashmashosYereim18Minutes",
+    "java3": "getBainHashmashosYereim18Minutes",
+    "swift": "beinHashmashosYereim18Minutes",
+    "rust": "getBainHashmashosYereim18Minutes"
+  },
+  {
+    "id": "getBainHashmashosYereim3Point05Degrees",
+    "java": "getBainHashmashosYereim3Point05Degrees",
+    "java3": "getBainHashmashosYereim3Point05Degrees",
+    "swift": "beinHashmashosYereim3Point5Degrees",
+    "rust": "getBainHashmashosYereim3Point05Degrees"
+  },
+  {
+    "id": "getBainHashmashosYereim16Point875Minutes",
+    "java": "getBainHashmashosYereim16Point875Minutes",
+    "java3": "getBainHashmashosYereim16Point875Minutes",
+    "swift": "beinHashmashosYereim16Point875Minutes",
+    "rust": "getBainHashmashosYereim16Point875Minutes"
+  },
+  {
+    "id": "getBainHashmashosYereim2Point8Degrees",
+    "java": "getBainHashmashosYereim2Point8Degrees",
+    "java3": "getBainHashmashosYereim2Point8Degrees",
+    "swift": "beinHashmashosYereim2Point8Degrees",
+    "rust": "getBainHashmashosYereim2Point8Degrees"
+  },
+  {
+    "id": "getBainHashmashosYereim13Point5Minutes",
+    "java": "getBainHashmashosYereim13Point5Minutes",
+    "java3": "getBainHashmashosYereim13Point5Minutes",
+    "swift": "beinHashmashosYereim13Point5Minutes",
+    "rust": "getBainHashmashosYereim13Point5Minutes"
+  },
+  {
+    "id": "getBainHashmashosYereim2Point1Degrees",
+    "java": "getBainHashmashosYereim2Point1Degrees",
+    "java3": "getBainHashmashosYereim2Point1Degrees",
+    "swift": "beinHashmashosYereim2Point1Degrees",
+    "rust": "getBainHashmashosYereim2Point1Degrees"
+  },
+  {
+    "id": "getTzaisGeonim3Point7Degrees",
+    "java": "getTzaisGeonim3Point7Degrees",
+    "java3": "getTzaisGeonim3Point7Degrees",
+    "swift": "tzeisGeonim3Point7Degrees",
+    "rust": "getTzaisGeonim3Point7Degrees"
+  },
+  {
+    "id": "getTzaisGeonim3Point8Degrees",
+    "java": "getTzaisGeonim3Point8Degrees",
+    "java3": "getTzaisGeonim3Point8Degrees",
+    "swift": "tzeisGeonim3Point8Degrees",
+    "rust": "getTzaisGeonim3Point8Degrees"
+  },
+  {
+    "id": "getTzaisGeonim5Point95Degrees",
+    "java": "getTzaisGeonim5Point95Degrees",
+    "java3": "getTzaisGeonim5Point95Degrees",
+    "swift": "tzeisGeonim5Point95Degrees",
+    "rust": "getTzaisGeonim5Point95Degrees"
+  },
+  {
+    "id": "getTzaisGeonim6Point45Degrees",
+    "java": "getTzaisGeonim6Point45Degrees",
+    "java3": "getTzaisGeonim6Point45Degrees",
+    "swift": "tzeisGeonim6Point45Degrees",
+    "rust": "getTzaisGeonim6Point45Degrees"
+  },
+  {
+    "id": "getTzaisGeonim7Point083Degrees",
+    "java": "getTzaisGeonim7Point083Degrees",
+    "java3": "getTzaisGeonim7Point083Degrees",
+    "swift": "tzeisGeonim7Point083Degrees",
+    "rust": "getTzaisGeonim7Point083Degrees"
+  },
+  {
+    "id": "getTzaisGeonim7Point67Degrees",
+    "java": "getTzaisGeonim7Point67Degrees",
+    "java3": "getTzaisGeonim7Point67Degrees",
+    "swift": "tzeisGeonim7Point67Degrees",
+    "rust": "getTzaisGeonim7Point67Degrees"
+  },
+  {
+    "id": "getTzaisGeonim9Point3Degrees",
+    "java": "getTzaisGeonim9Point3Degrees",
+    "java3": "getTzaisGeonim9Point3Degrees",
+    "swift": "tzeisGeonim9Point3Degrees",
+    "rust": "getTzaisGeonim9Point3Degrees"
+  },
+  {
+    "id": "getTzaisGeonim9Point75Degrees",
+    "java": "getTzaisGeonim9Point75Degrees",
+    "java3": "getTzaisGeonim9Point75Degrees",
+    "swift": "tzeisGeonim9Point75Degrees",
+    "rust": "getTzaisGeonim9Point75Degrees"
+  },
+  {
+    "id": "getSofZmanShmaMGA19Point8Degrees",
+    "java": "getSofZmanShmaMGA19Point8Degrees",
+    "java3": "getSofZmanShmaMGA19Point8Degrees",
+    "swift": "latestShemaMGA19Point8Degrees",
+    "rust": "getSofZmanShmaMGA19Point8Degrees"
+  },
+  {
+    "id": "getSofZmanShmaMGA16Point1Degrees",
+    "java": "getSofZmanShmaMGA16Point1Degrees",
+    "java3": "getSofZmanShmaMGA16Point1Degrees",
+    "swift": "latestShemaMGA16Point1Degrees",
+    "rust": "getSofZmanShmaMGA16Point1Degrees"
+  },
+  {
+    "id": "getSofZmanShmaMGA18Degrees",
+    "java": "getSofZmanShmaMGA18Degrees",
+    "java3": "getSofZmanShmaMGA18Degrees",
+    "swift": "latestShemaMGA18Degrees",
+    "rust": "getSofZmanShmaMGA18Degrees"
+  },
+  {
+    "id": "getSofZmanShmaMGA72MinutesZmanis",
+    "java": "getSofZmanShmaMGA72MinutesZmanis",
+    "java3": "getSofZmanShmaMGA72MinutesZmanis",
+    "swift": "latestShemaMGA72MinutesZmanis",
+    "rust": "getSofZmanShmaMGA72MinutesZmanis"
+  },
+  {
+    "id": "getSofZmanShmaMGA90Minutes",
+    "java": "getSofZmanShmaMGA90Minutes",
+    "java3": "getSofZmanShmaMGA90Minutes",
+    "swift": "latestShemaMGA90Minutes",
+    "rust": "getSofZmanShmaMGA90Minutes"
+  },
+  {
+    "id": "getSofZmanShmaMGA90MinutesZmanis",
+    "java": "getSofZmanShmaMGA90MinutesZmanis",
+    "java3": "getSofZmanShmaMGA90MinutesZmanis",
+    "swift": "latestShemaMGA90MinutesZmanis",
+    "rust": "getSofZmanShmaMGA90MinutesZmanis"
+  },
+  {
+    "id": "getSofZmanShmaMGA96Minutes",
+    "java": "getSofZmanShmaMGA96Minutes",
+    "java3": "getSofZmanShmaMGA96Minutes",
+    "swift": "latestShemaMGA96Minutes",
+    "rust": "getSofZmanShmaMGA96Minutes"
+  },
+  {
+    "id": "getSofZmanShmaMGA96MinutesZmanis",
+    "java": "getSofZmanShmaMGA96MinutesZmanis",
+    "java3": "getSofZmanShmaMGA96MinutesZmanis",
+    "swift": "latestShemaMGA96MinutesZmanis",
+    "rust": "getSofZmanShmaMGA96MinutesZmanis"
+  },
+  {
+    "id": "getSofZmanShmaMGA120Minutes",
+    "java": "getSofZmanShmaMGA120Minutes",
+    "java3": "getSofZmanShmaMGA120Minutes",
+    "swift": "latestShemaMGA120Minutes",
+    "rust": "getSofZmanShmaMGA120Minutes"
+  },
+  {
+    "id": "getSofZmanShmaAteretTorah",
+    "java": "getSofZmanShmaAteretTorah",
+    "java3": "getSofZmanShmaAteretTorah",
+    "swift": "latestShemaAteretTorah",
+    "rust": "getSofZmanShmaAteretTorah"
+  },
+  {
+    "id": "getSofZmanShmaBaalHatanya",
+    "java": "getSofZmanShmaBaalHatanya",
+    "java3": "getSofZmanShmaBaalHatanya",
+    "swift": "latestShemaBaalHatanya",
+    "rust": "getSofZmanShmaBaalHatanya"
+  },
+  {
+    "id": "getSofZmanShma3HoursBeforeChatzos",
+    "java": "getSofZmanShma3HoursBeforeChatzos",
+    "java3": "getSofZmanShma3HoursBeforeChatzos",
+    "swift": "latestShema3HoursBeforeChatzos",
+    "rust": "getSofZmanShma3HoursBeforeChatzos"
+  },
+  {
+    "id": "getSofZmanShmaAlos16Point1ToSunset",
+    "java": "getSofZmanShmaAlos16Point1ToSunset",
+    "java3": "getSofZmanShmaAlos16Point1ToSunset",
+    "swift": "latestShemaAlos16Point1ToSunset",
+    "rust": "getSofZmanShmaAlos16Point1ToSunset"
+  },
+  {
+    "id": "getSofZmanShmaAlos16Point1ToTzaisGeonim7Point083Degrees",
+    "java": "getSofZmanShmaAlos16Point1ToTzaisGeonim7Point083Degrees",
+    "java3": "getSofZmanShmaAlos16Point1ToTzaisGeonim7Point083Degrees",
+    "swift": "latestShemaAlos16Point1ToTzeisGeonim7Point083Degrees",
+    "rust": "getSofZmanShmaAlos16Point1ToTzaisGeonim7Point083Degrees"
+  },
+  {
+    "id": "getSofZmanTfilaMGA19Point8Degrees",
+    "java": "getSofZmanTfilaMGA19Point8Degrees",
+    "java3": "getSofZmanTfilaMGA19Point8Degrees",
+    "swift": "latestTefilaMGA19Point8Degrees",
+    "rust": "getSofZmanTfilaMGA19Point8Degrees"
+  },
+  {
+    "id": "getSofZmanTfilaMGA16Point1Degrees",
+    "java": "getSofZmanTfilaMGA16Point1Degrees",
+    "java3": "getSofZmanTfilaMGA16Point1Degrees",
+    "swift": "latestTefilaMGA16Point1Degrees",
+    "rust": "getSofZmanTfilaMGA16Point1Degrees"
+  },
+  {
+    "id": "getSofZmanTfilaMGA18Degrees",
+    "java": "getSofZmanTfilaMGA18Degrees",
+    "java3": "getSofZmanTfilaMGA18Degrees",
+    "swift": "latestTefilaMGA18Degrees",
+    "rust": "getSofZmanTfilaMGA18Degrees"
+  },
+  {
+    "id": "getSofZmanTfilaMGA72MinutesZmanis",
+    "java": "getSofZmanTfilaMGA72MinutesZmanis",
+    "java3": "getSofZmanTfilaMGA72MinutesZmanis",
+    "swift": "latestTefilaMGA72MinutesZmanis",
+    "rust": "getSofZmanTfilaMGA72MinutesZmanis"
+  },
+  {
+    "id": "getSofZmanTfilaMGA90Minutes",
+    "java": "getSofZmanTfilaMGA90Minutes",
+    "java3": "getSofZmanTfilaMGA90Minutes",
+    "swift": "latestTefilaMGA90Minutes",
+    "rust": "getSofZmanTfilaMGA90Minutes"
+  },
+  {
+    "id": "getSofZmanTfilaMGA90MinutesZmanis",
+    "java": "getSofZmanTfilaMGA90MinutesZmanis",
+    "java3": "getSofZmanTfilaMGA90MinutesZmanis",
+    "swift": "latestTefilaMGA90MinutesZmanis",
+    "rust": "getSofZmanTfilaMGA90MinutesZmanis"
+  },
+  {
+    "id": "getSofZmanTfilaMGA96Minutes",
+    "java": "getSofZmanTfilaMGA96Minutes",
+    "java3": "getSofZmanTfilaMGA96Minutes",
+    "swift": "latestTefilaMGA96Minutes",
+    "rust": "getSofZmanTfilaMGA96Minutes"
+  },
+  {
+    "id": "getSofZmanTfilaMGA96MinutesZmanis",
+    "java": "getSofZmanTfilaMGA96MinutesZmanis",
+    "java3": "getSofZmanTfilaMGA96MinutesZmanis",
+    "swift": "latestTefilaMGA96MinutesZmanis",
+    "rust": "getSofZmanTfilaMGA96MinutesZmanis"
+  },
+  {
+    "id": "getSofZmanTfilaMGA120Minutes",
+    "java": "getSofZmanTfilaMGA120Minutes",
+    "java3": "getSofZmanTfilaMGA120Minutes",
+    "swift": "latestTefilaMGA120Minutes",
+    "rust": "getSofZmanTfilaMGA120Minutes"
+  },
+  {
+    "id": "getSofZmanTfilaAteretTorah",
+    "java": "getSofZmanTfilaAteretTorah",
+    "java3": "getSofZmanTfilaAteretTorah",
+    "swift": "latestTefilahAteretTorah",
+    "rust": "getSofZmanTfilaAteretTorah"
+  },
+  {
+    "id": "getSofZmanTfilaBaalHatanya",
+    "java": "getSofZmanTfilaBaalHatanya",
+    "java3": "getSofZmanTfilaBaalHatanya",
+    "swift": "latestTefilaBaalHatanya",
+    "rust": "getSofZmanTfilaBaalHatanya"
+  },
+  {
+    "id": "getSofZmanTfila2HoursBeforeChatzos",
+    "java": "getSofZmanTfila2HoursBeforeChatzos",
+    "java3": "getSofZmanTfila2HoursBeforeChatzos",
+    "swift": "latestTefila2HoursBeforeChatzos",
+    "rust": "getSofZmanTfila2HoursBeforeChatzos"
+  }
+]
